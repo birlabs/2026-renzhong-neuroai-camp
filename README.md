@@ -63,4 +63,4 @@
 
 ## 五、pre说明
 **Dec18 2026**,
-汪钰茜[[PPT/261218-26-汪钰茜-Hopfield_1982_论文汇报.pptx](https://github.com/birlabs/2026-renzhong-neuroai-camp/blob/main/PPT/261218-26-%E6%B1%AA%E9%92%B0%E8%8C%9C-Hopfield_1982_%E8%AE%BA%E6%96%87%E6%B1%87%E6%8A%A5.pptx)],朱芷安[https://github.com/birlabs/2026-renzhong-neuroai-camp/blob/main/PPT/261218-26-%E6%9C%B1%E8%8A%B7%E5%AE%89-%E4%BB%8E%E5%A4%A7%E8%84%91%E8%AE%B0%E5%BF%86%E5%88%B0%E7%A5%9E%E7%BB%8F%E7%BC%96%E7%A0%81-.pptx]
+汪钰茜[(https://github.com/birlabs/2026-renzhong-neuroai-camp/blob/main/PPT/261218-26-%E6%B1%AA%E9%92%B0%E8%8C%9C-Hopfield_1982_%E8%AE%BA%E6%96%87%E6%B1%87%E6%8A%A5.pptx)],朱芷安[https://github.com/birlabs/2026-renzhong-neuroai-camp/blob/main/PPT/261218-26-%E6%9C%B1%E8%8A%B7%E5%AE%89-%E4%BB%8E%E5%A4%A7%E8%84%91%E8%AE%B0%E5%BF%86%E5%88%B0%E7%A5%9E%E7%BB%8F%E7%BC%96%E7%A0%81-.pptx]
