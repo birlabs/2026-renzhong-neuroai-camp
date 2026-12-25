@@ -61,7 +61,8 @@
 | 神经动力学 | 强化学习与模仿学习 | 仿生运动 |
 | 数字孪生脑 | 世界模型 | VLA与人机交互 |
 
+
 ## 五、pre说明
 **Dec18 2026**,
 汪钰茜[(https://github.com/birlabs/2026-renzhong-neuroai-camp/blob/main/PPT/261218-26-%E6%B1%AA%E9%92%B0%E8%8C%9C-Hopfield_1982_%E8%AE%BA%E6%96%87%E6%B1%87%E6%8A%A5.pptx)]
-,朱芷安[https://github.com/birlabs/2026-renzhong-neuroai-camp/blob/main/PPT/261218-26-%E6%9C%B1%E8%8A%B7%E5%AE%89-%E4%BB%8E%E5%A4%A7%E8%84%91%E8%AE%B0%E5%BF%86%E5%88%B0%E7%A5%9E%E7%BB%8F%E7%BC%96%E7%A0%81-.pptx]
+,朱芷安[https://github.com/birlabs/2026-renzhong-neuroai-camp/blob/main/PPT/261218-26-%E6%9C%B1%E8%8A%B7%E5%AE%89-%E4%BB%8E%E5%A4%A7%E8%84%91%E8%AE%B0%E5%BF%86%E5%88%B0%E7%A5%9E%E7%BB%8F%E7%BC%96%E7%A0%81-.pptx],张沛琳[https://github.com/birlabs/2026-renzhong-neuroai-camp/blob/main/PPT/261218-25-%E5%BC%A0%E6%B2%9B%E7%90%B3-LOG-Nav%EF%BC%9A%E6%9C%BA%E5%99%A8%E4%BA%BA%E7%A9%BA%E9%97%B4%E8%A1%A8%E7%A4%BA%E4%B8%8E%E5%88%86%E5%B1%82%E5%AF%BC%E8%88%AA.pptx]
